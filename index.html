@@ -6,18 +6,19 @@
     <title>Kingsley Mgbachi | DevOps Engineer</title>
     <meta
       name="description"
-      content="Kingsley Mgbachi is a DevOps engineer at Swisscom in Switzerland, working on CI/CD pipelines, Kubernetes and infrastructure as code."
+      content="Kingsley Mgbachi, DevOps Engineer at Swisscom, focused on IT security operations and compliance."
     />
     <link rel="canonical" href="https://kingsleyukr.github.io/" />
-    <meta name="theme-color" content="#eef1ee" />
+    <meta name="theme-color" content="#f3f4f2" />
+    <meta name="color-scheme" content="light dark" />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
 
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Kingsley Mgbachi" />
-    <meta property="og:title" content="Kingsley Mgbachi | DevOps Engineer at Swisscom" />
+    <meta property="og:title" content="Kingsley Mgbachi | DevOps Engineer" />
     <meta
       property="og:description"
-      content="DevOps engineer in Switzerland: CI/CD pipelines, Kubernetes and infrastructure as code. See my experience, projects and skills."
+      content="DevOps Engineer at Swisscom, focused on IT security operations and compliance."
     />
     <meta property="og:url" content="https://kingsleyukr.github.io/" />
     <meta property="og:image" content="https://kingsleyukr.github.io/img/og.jpg" />
@@ -30,290 +31,139 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=JetBrains+Mono:wght@400;500&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..900&display=swap"
       rel="stylesheet"
     />
+    <script>(function(){var d=document.documentElement,t=null;d.classList.add("js");try{t=localStorage.getItem("theme")}catch(e){}d.dataset.theme=t||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")})();</script>
     <link rel="stylesheet" href="style.css" />
     <script src="script.js" defer></script>
+    <script src="kit.js" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
 
     <header class="site-header">
-      <div class="wrap header-inner">
-        <a class="brand" href="#top" aria-label="Kingsley Mgbachi, back to top">
-          <span class="brand-mark" aria-hidden="true">KM</span>
-          <span class="brand-name" translate="no">Kingsley Mgbachi</span>
-        </a>
-        <button
-          class="menu-toggle"
-          type="button"
-          aria-expanded="false"
-          aria-controls="site-nav"
-        >
-          <span class="menu-toggle-bars" aria-hidden="true"></span>
-          <span class="visually-hidden">Menu</span>
-        </button>
-        <nav id="site-nav" class="site-nav" aria-label="Main">
-          <ul>
-            <li><a href="#about">About</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#project">Project</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#contact">Contact</a></li>
-          </ul>
-        </nav>
-      </div>
+      <a class="home" href="#top" translate="no">Kingsley Mgbachi<span class="dot">.</span></a>
+      <nav aria-label="Main">
+        <a href="#experience">Experience</a>
+        <a href="#project">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+        <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Dark theme" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg></button>
+      </nav>
     </header>
 
     <main id="main">
       <section class="hero" id="top">
-        <div class="wrap hero-inner">
-          <div class="hero-text">
-            <p class="eyebrow">
-              <span class="dot dot-running" aria-hidden="true"></span>
-              DevOps Engineer at Swisscom &middot; Switzerland
-            </p>
-            <h1 translate="no">Kingsley Mgbachi</h1>
-            <p class="lede">
-              I automate the path from a commit to production: CI/CD pipelines,
-              Kubernetes and infrastructure as code. I came into tech from
-              public health, and I still care most about systems people can
-              rely on.
-            </p>
-            <div class="actions">
-              <a class="btn btn-primary" href="#project">See my work</a>
-              <a
-                class="btn btn-ghost"
-                href="https://www.linkedin.com/in/kingsleymgb/"
-                target="_blank"
-                rel="noopener"
-                >Connect on LinkedIn<span class="ext" aria-hidden="true">&nearr;</span></a
-              >
-            </div>
-          </div>
-          <figure class="hero-photo">
-            <img
-              src="img/kingsley.jpg"
-              width="720"
-              height="900"
-              alt="Portrait of Kingsley Mgbachi smiling, wearing a green knit sweater"
-              fetchpriority="high"
-            />
-          </figure>
+        <div class="hero-text">
+          <h1 translate="no">Kingsley<br />Mgbachi<span class="dot">.</span></h1>
+          <p class="role">DevOps Engineer at Swisscom, focused on IT security operations</p>
+          <p class="intro">Originally from Nigeria, now in Switzerland. I came to tech from public health.</p>
         </div>
+        <figure class="portrait tilt">
+          <img
+            src="img/kingsley.jpg"
+            width="720"
+            height="900"
+            alt="Portrait of Kingsley Mgbachi smiling, wearing a green knit sweater"
+            fetchpriority="high"
+          />
+          <img class="portrait-color" src="img/kingsley.jpg" width="720" height="900" alt="" aria-hidden="true" />
+        </figure>
       </section>
 
-      <section class="section" id="about" aria-labelledby="about-title">
-        <div class="wrap about-inner">
-          <div class="about-text">
-            <h2 id="about-title">About</h2>
-            <p>
-              Hallo! I'm Kingsley, originally from Nigeria and now living in
-              Switzerland. I studied health education and public health, then
-              retrained in tech through the Powercoders program in Bern. Since
-              2023 I've worked as a DevOps engineer at Swisscom, after a start
-              in IT support and web development.
-            </p>
-            <p>
-              Away from the keyboard I cycle, read, play and watch football, and
-              cook a good jollof rice.
-            </p>
-          </div>
-          <ul class="hobbies" aria-label="Outside work">
-            <li>
-              <img src="img/hobby-cycling.jpg" width="480" height="600" loading="lazy" alt="Bicycle handlebars on a country path at sunset" />
-              <span>Cycling</span>
+      <section class="experience" id="experience" aria-labelledby="experience-title">
+        <h2 id="experience-title" class="label">Experience</h2>
+        <div class="timeline">
+          <svg class="route-line" viewBox="0 0 100 1000" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+            <path pathLength="1" d="M50 0 C 95 120, 5 230, 50 330 S 95 560, 50 660 S 5 890, 50 1000" />
+          </svg>
+          <ol class="jobs">
+            <li class="job job-now">
+              <h3>Swisscom</h3>
+              <p class="what">DevOps Engineer · Switzerland</p>
+              <p class="when">Jul 2023 – present</p>
+              <p class="detail">I work in IT security operations, keeping our systems secure and compliant with regulatory requirements.</p>
             </li>
-            <li>
-              <img src="img/hobby-reading.jpg" width="480" height="600" loading="lazy" alt="Stacks of books, one lying open" />
-              <span>Reading</span>
+            <li class="job">
+              <h3>Powercoders</h3>
+              <p class="what">Web Development Trainee · Bern</p>
+              <p class="when">Apr – Jun 2023</p>
             </li>
-            <li>
-              <img src="img/hobby-football.jpg" width="480" height="600" loading="lazy" alt="Football players contesting the ball on a pitch at sunset" />
-              <span>Football</span>
-            </li>
-            <li>
-              <img src="img/hobby-mindfulness.jpg" width="480" height="600" loading="lazy" alt="Handwritten note reading: be mindful, not mind full" />
-              <span>Mindfulness</span>
-            </li>
-          </ul>
-        </div>
-      </section>
-
-      <section class="section section-alt" id="experience" aria-labelledby="experience-title">
-        <div class="wrap">
-          <h2 id="experience-title">Experience &amp; education</h2>
-          <div class="run-meta" aria-hidden="true">
-            <span>career / main</span>
-            <span>3 passed &middot; 1 running</span>
-          </div>
-          <ol class="pipeline">
-            <li class="stage stage-done">
-              <p class="stage-label"><span class="status status-done"></span>learn</p>
-              <h3>BSc in Health Education</h3>
-              <p class="stage-place">Delta State University, Nigeria</p>
-              <ul>
-                <li>Health and safety education</li>
-                <li>Environmental health</li>
-              </ul>
-            </li>
-            <li class="stage stage-done">
-              <p class="stage-label"><span class="status status-done"></span>specialise</p>
-              <h3>MSc in Community &amp; Public Health</h3>
-              <p class="stage-place">University of Benin, Nigeria</p>
-              <ul>
-                <li>Health promotion and education</li>
-                <li>Health, safety and environment</li>
-              </ul>
-            </li>
-            <li class="stage stage-done">
-              <p class="stage-label"><span class="status status-done"></span>retrain</p>
-              <h3>Powercoders bootcamp</h3>
-              <p class="stage-place">ICT work integration program, Bern</p>
-              <ul>
-                <li>HTML, CSS and JavaScript foundations</li>
-                <li>Weekly business and teamwork training</li>
-              </ul>
-            </li>
-            <li class="stage stage-running">
-              <p class="stage-label">
-                <span class="status status-running"></span>ship
-                <span class="stage-state">running since Jul 2023</span>
-              </p>
-              <h3>DevOps Engineer</h3>
-              <p class="stage-place">Swisscom, Switzerland</p>
-              <ul>
-                <li>Automate infrastructure and configuration with Terraform and Ansible</li>
-                <li>Build and maintain CI/CD pipelines in Jenkins and GitHub Actions</li>
-                <li>Run containerised workloads with Docker and Kubernetes</li>
-                <li>Monitor services with Prometheus and Grafana on Azure and AWS</li>
-              </ul>
+            <li class="job">
+              <h3>HiCoders</h3>
+              <p class="what">Software Developer trainee · Zurich</p>
+              <p class="when">Jul 2022 – May 2023</p>
+              <p class="detail">Full-stack web programming.</p>
             </li>
           </ol>
         </div>
+
+        <h2 class="label education-title">Education</h2>
+        <ul class="education">
+          <li>
+            <span class="when">2016 – 2018</span>
+            <span>Master's in Public Health Education and Promotion, University of Benin</span>
+          </li>
+          <li>
+            <span class="when">2008 – 2013</span>
+            <span>Bachelor's in Public Health Education and Promotion, Delta State University</span>
+          </li>
+        </ul>
       </section>
 
-      <section class="section" id="project" aria-labelledby="project-title">
-        <div class="wrap">
-          <h2 id="project-title">Project</h2>
-          <article class="project">
-            <div class="project-shot">
-              <img
-                src="img/wearcast.jpg"
-                width="390"
-                height="620"
-                loading="lazy"
-                alt="WearCast start screen: Dress for the whole day, not just this minute, with a Use my location button"
-              />
-            </div>
-            <div class="project-body">
-              <p class="project-kicker">Side project &middot; live</p>
-              <h3 translate="no">WearCast</h3>
-              <p class="project-pitch">
-                A weather app that tells you what to wear for the whole day, not
-                just for right now.
-              </p>
-              <ul class="project-points">
-                <li>Reads the forecast from 07:00 to 22:00 and plans layers for temperature swings and rain windows</li>
-                <li>Sends a morning outfit, an evening preview and severe-weather warnings</li>
-                <li>Installs on your phone from the browser and works offline</li>
-                <li>Available in English, German and French</li>
-              </ul>
-              <ul class="tags" aria-label="Built with">
-                <li>TypeScript</li>
-                <li>PWA</li>
-                <li>Cloudflare Workers</li>
-                <li>Cloudflare Pages</li>
-                <li>GitHub Actions</li>
-                <li>Open-Meteo</li>
-              </ul>
-              <p class="project-note">Deployed by CI on every push to main, and runs on free-tier hosting.</p>
-              <div class="actions">
-                <a class="btn btn-primary" href="https://wearcast.pages.dev" target="_blank" rel="noopener"
-                  >Open WearCast<span class="ext" aria-hidden="true">&nearr;</span></a
-                >
-                <a class="btn btn-ghost" href="https://github.com/kingsleyukr" target="_blank" rel="noopener"
-                  >More on GitHub<span class="ext" aria-hidden="true">&nearr;</span></a
-                >
-              </div>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="section section-alt" id="skills" aria-labelledby="skills-title">
-        <div class="wrap">
-          <h2 id="skills-title">Skills</h2>
-          <dl class="skills">
-            <div>
-              <dt>Containers &amp; orchestration</dt>
-              <dd><ul class="tags"><li>Docker</li><li>Kubernetes</li></ul></dd>
-            </div>
-            <div>
-              <dt>Infrastructure as code</dt>
-              <dd><ul class="tags"><li>Terraform</li><li>Ansible</li></ul></dd>
-            </div>
-            <div>
-              <dt>CI/CD</dt>
-              <dd><ul class="tags"><li>Jenkins</li><li>GitHub Actions</li><li>Git</li></ul></dd>
-            </div>
-            <div>
-              <dt>Cloud</dt>
-              <dd><ul class="tags"><li>Azure</li><li>AWS</li></ul></dd>
-            </div>
-            <div>
-              <dt>Observability</dt>
-              <dd><ul class="tags"><li>Prometheus</li><li>Grafana</li></ul></dd>
-            </div>
-            <div>
-              <dt>Scripting &amp; OS</dt>
-              <dd><ul class="tags"><li>Linux</li><li>Bash</li><li>Python</li><li>PowerShell</li></ul></dd>
-            </div>
-          </dl>
-        </div>
-      </section>
-
-      <section class="section" id="contact" aria-labelledby="contact-title">
-        <div class="wrap contact-inner">
-          <div>
-            <h2 id="contact-title">Contact</h2>
-            <p class="contact-lede">The quickest way to reach me is a message on LinkedIn.</p>
+      <section class="work" id="project" aria-labelledby="project-title">
+        <h2 id="project-title" class="label">Hobby projects</h2>
+        <article class="project">
+          <div class="project-text">
+            <h3 translate="no">WearCast</h3>
+            <p>
+              A weather app that tells you what to wear for the whole day, not
+              just right now. It can send a morning outfit, an evening preview
+              and severe-weather warnings, and it works offline.
+            </p>
+            <p class="links">
+              <a href="https://wearcast.pages.dev" target="_blank" rel="noopener">Open WearCast<span aria-hidden="true"> ↗</span></a>
+            </p>
           </div>
-          <ul class="contact-links">
-            <li>
-              <a href="https://www.linkedin.com/in/kingsleymgb/" target="_blank" rel="noopener">
-                <span class="contact-name">LinkedIn</span>
-                <span class="contact-handle">in/kingsleymgb</span>
-                <span class="ext" aria-hidden="true">&nearr;</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://github.com/kingsleyukr" target="_blank" rel="noopener">
-                <span class="contact-name">GitHub</span>
-                <span class="contact-handle">kingsleyukr</span>
-                <span class="ext" aria-hidden="true">&nearr;</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://codepen.io/kingsley-ch" target="_blank" rel="noopener">
-                <span class="contact-name">CodePen</span>
-                <span class="contact-handle">kingsley-ch</span>
-                <span class="ext" aria-hidden="true">&nearr;</span>
-              </a>
-            </li>
-          </ul>
-        </div>
+          <img class="project-shot tilt" src="img/wearcast.jpg" width="390" height="620" loading="lazy" alt="WearCast start screen: Dress for the whole day, not just this minute" />
+        </article>
+        <article class="project">
+          <div class="project-text">
+            <h3>Church website</h3>
+            <p>A website for a church community in English, German and French, with events, a weekly schedule and a contact form. Self-hosted with Docker.</p>
+            <p class="links">
+              <a href="https://lwibern.ch" target="_blank" rel="noopener">lwibern.ch<span aria-hidden="true"> ↗</span></a>
+            </p>
+          </div>
+          <img class="project-shot tilt" src="img/church.jpg" width="390" height="620" loading="lazy" alt="Church website home page on a phone" />
+        </article>
+      </section>
+
+      <section class="skills" id="skills" aria-labelledby="skills-title">
+        <h2 id="skills-title" class="label">Skills</h2>
+        <dl>
+          <div><dt>Security</dt><dd>Security operations, compliance, Splunk</dd></div>
+          <div><dt>Containers</dt><dd>Docker, Kubernetes</dd></div>
+          <div><dt>Cloud</dt><dd>AWS</dd></div>
+          <div><dt>Monitoring &amp; logging</dt><dd>Prometheus, Grafana, ELK</dd></div>
+          <div><dt>OS &amp; scripting</dt><dd>Linux, Python</dd></div>
+          <div><dt>Languages</dt><dd>English (native), German (professional, B2)</dd></div>
+          <div><dt>Certificates</dt><dd>Google IT Support Professional Certificate, Introduction to Kubernetes, Introduction to Cloud Computing</dd></div>
+        </dl>
+      </section>
+
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title" class="label">Contact</h2>
+        <p class="contact-line">
+          <a href="https://www.linkedin.com/in/kingsleymgb/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/kingsleyukr" target="_blank" rel="noopener">GitHub</a>
+          <span class="email" data-email-box hidden><a href="#contact" data-email="open">Email me</a></span>
+        </p>
+        <p class="aside">Outside work: good food, gaming, cycling and football.</p>
       </section>
     </main>
 
-    <footer class="site-footer">
-      <div class="wrap footer-inner">
-        <p>&copy; 2026 Kingsley Mgbachi</p>
-        <p>Plain HTML and CSS, hosted on GitHub Pages.</p>
-      </div>
-    </footer>
-
-    <a href="#top" class="to-top" aria-label="Back to top">&uarr;</a>
+    <footer class="site-footer">© 2026 Kingsley Mgbachi</footer>
   </body>
 </html>
