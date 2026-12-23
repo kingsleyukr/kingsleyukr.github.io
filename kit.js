@@ -13,8 +13,8 @@
 
   /* ---------- theme ---------- */
   const root = document.documentElement;
-  const meta = document.querySelector('meta[name="theme-color"]');
-  const syncMeta = () => { if (meta) meta.content = getComputedStyle(document.body).backgroundColor; };
+  const metas = document.querySelectorAll('meta[name="theme-color"]');
+  const syncMeta = () => { const c = getComputedStyle(document.body).backgroundColor; metas.forEach((m) => { m.content = c; }); };
   const apply = (t, save) => {
     root.dataset.theme = t;
     if (save) { try { localStorage.setItem("theme", t); } catch {} }

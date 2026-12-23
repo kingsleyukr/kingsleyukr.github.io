@@ -1,169 +1,236 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>Kingsley Mgbachi | DevOps Engineer</title>
-    <meta
-      name="description"
-      content="Kingsley Mgbachi, DevOps Engineer at Swisscom, focused on IT security operations and compliance."
-    />
+    <meta name="description" content="Kingsley Mgbachi, DevOps Engineer, focused on IT security operations and compliance." />
     <link rel="canonical" href="https://kingsleyukr.github.io/" />
-    <meta name="theme-color" content="#f3f4f2" />
-    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#211b40" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#e4def4" media="(prefers-color-scheme: light)" />
+    <meta name="color-scheme" content="dark light" />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
 
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Kingsley Mgbachi" />
     <meta property="og:title" content="Kingsley Mgbachi | DevOps Engineer" />
-    <meta
-      property="og:description"
-      content="DevOps Engineer at Swisscom, focused on IT security operations and compliance."
-    />
+    <meta property="og:description" content="DevOps Engineer, focused on IT security operations and compliance." />
     <meta property="og:url" content="https://kingsleyukr.github.io/" />
     <meta property="og:image" content="https://kingsleyukr.github.io/img/og.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Kingsley Mgbachi, DevOps Engineer" />
+    <meta property="og:image:alt" content="Kingsley Mgbachi, DevOps Engineer, shown as a retro game save file with a portrait" />
     <meta property="og:locale" content="en_US" />
     <meta name="twitter:card" content="summary_large_image" />
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..900&display=swap"
-      rel="stylesheet"
-    />
-    <script>(function(){var d=document.documentElement,t=null;d.classList.add("js");try{t=localStorage.getItem("theme")}catch(e){}d.dataset.theme=t||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")})();</script>
+    <link rel="preload" href="fonts/pixelify-sans.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="fonts/atkinson-hyperlegible-400.woff2" as="font" type="font/woff2" crossorigin />
+    <script>
+      // Runs before the first paint: theme, motion, and whether the title screen is due.
+      (function () {
+        var d = document.documentElement, theme, motion, booted;
+        var mq = function (q) { return matchMedia(q).matches; };
+        try {
+          theme = localStorage.getItem("theme");
+          motion = localStorage.getItem("motion");
+          booted = sessionStorage.getItem("booted");
+        } catch (e) {}
+        d.classList.add("js");
+        d.dataset.theme = theme === "light" || theme === "dark" ? theme : mq("(prefers-color-scheme: dark)") ? "dark" : "light";
+        d.dataset.motion = mq("(prefers-reduced-motion: reduce)") || motion === "off" ? "off" : "on";
+        if (d.dataset.motion === "on" && !booted && !location.hash) {
+          d.classList.add("booting");
+          setTimeout(function () { d.classList.remove("booting"); }, 5000); // never leave the page covered
+        }
+      })();
+    </script>
     <link rel="stylesheet" href="style.css" />
-    <script src="script.js" defer></script>
     <script src="kit.js" defer></script>
+    <script src="script.js" defer></script>
   </head>
   <body>
+    <svg width="0" height="0" class="sprite" aria-hidden="true" focusable="false">
+      <symbol id="i-shield" viewBox="0 0 12 12"><path d="M1 0h4v1h-4zM7 0h4v1h-4zM1 1h10v1h-10zM1 2h2v1h-2zM9 2h2v1h-2zM1 3h2v1h-2zM7 3h1v1h-1zM9 3h2v1h-2zM1 4h2v1h-2zM6 4h2v1h-2zM9 4h2v1h-2zM1 5h3v1h-3zM5 5h2v1h-2zM9 5h2v1h-2zM1 6h2v1h-2zM4 6h3v1h-3zM9 6h2v1h-2zM1 7h2v1h-2zM5 7h1v1h-1zM9 7h2v1h-2zM2 8h2v1h-2zM8 8h2v1h-2zM3 9h2v1h-2zM7 9h2v1h-2zM4 10h4v1h-4zM5 11h2v1h-2z"/></symbol>
+      <symbol id="i-gauge" viewBox="0 0 12 12"><path d="M0 0h2v1h-2zM0 1h2v1h-2zM9 1h2v1h-2zM0 2h2v1h-2zM9 2h2v1h-2zM0 3h2v1h-2zM6 3h2v1h-2zM9 3h2v1h-2zM0 4h2v1h-2zM6 4h2v1h-2zM9 4h2v1h-2zM0 5h2v1h-2zM3 5h2v1h-2zM6 5h2v1h-2zM9 5h2v1h-2zM0 6h2v1h-2zM3 6h2v1h-2zM6 6h2v1h-2zM9 6h2v1h-2zM0 7h2v1h-2zM3 7h2v1h-2zM6 7h2v1h-2zM9 7h2v1h-2zM0 8h2v1h-2zM3 8h2v1h-2zM6 8h2v1h-2zM9 8h2v1h-2zM0 9h2v1h-2zM0 10h12v1h-12zM0 11h12v1h-12z"/></symbol>
+      <symbol id="i-crate" viewBox="0 0 12 12"><path d="M0 0h12v1h-12zM0 1h2v1h-2zM10 1h2v1h-2zM0 2h1v1h-1zM2 2h1v1h-1zM9 2h1v1h-1zM11 2h1v1h-1zM0 3h1v1h-1zM3 3h1v1h-1zM8 3h1v1h-1zM11 3h1v1h-1zM0 4h1v1h-1zM4 4h1v1h-1zM7 4h1v1h-1zM11 4h1v1h-1zM0 5h1v1h-1zM5 5h2v1h-2zM11 5h1v1h-1zM0 6h1v1h-1zM5 6h2v1h-2zM11 6h1v1h-1zM0 7h1v1h-1zM4 7h1v1h-1zM7 7h1v1h-1zM11 7h1v1h-1zM0 8h1v1h-1zM3 8h1v1h-1zM8 8h1v1h-1zM11 8h1v1h-1zM0 9h1v1h-1zM2 9h1v1h-1zM9 9h1v1h-1zM11 9h1v1h-1zM0 10h2v1h-2zM10 10h2v1h-2zM0 11h12v1h-12z"/></symbol>
+      <symbol id="i-cloud" viewBox="0 0 12 12"><path d="M4 1h4v1h-4zM3 2h1v1h-1zM8 2h1v1h-1zM2 3h1v1h-1zM9 3h2v1h-2zM1 4h2v1h-2zM11 4h1v1h-1zM0 5h1v1h-1zM11 5h1v1h-1zM0 6h1v1h-1zM11 6h1v1h-1zM0 7h1v1h-1zM11 7h1v1h-1zM1 8h10v1h-10zM2 10h1v1h-1zM5 10h1v1h-1zM8 10h1v1h-1z"/></symbol>
+      <symbol id="i-prompt" viewBox="0 0 12 12"><path d="M0 0h12v1h-12zM0 1h1v1h-1zM11 1h1v1h-1zM0 2h12v1h-12zM0 3h1v1h-1zM11 3h1v1h-1zM0 4h1v1h-1zM2 4h1v1h-1zM11 4h1v1h-1zM0 5h1v1h-1zM3 5h1v1h-1zM11 5h1v1h-1zM0 6h1v1h-1zM4 6h1v1h-1zM11 6h1v1h-1zM0 7h1v1h-1zM3 7h1v1h-1zM11 7h1v1h-1zM0 8h1v1h-1zM2 8h1v1h-1zM5 8h4v1h-4zM11 8h1v1h-1zM0 9h1v1h-1zM11 9h1v1h-1zM0 10h12v1h-12z"/></symbol>
+      <symbol id="i-speech" viewBox="0 0 12 12"><path d="M1 0h10v1h-10zM0 1h1v1h-1zM11 1h1v1h-1zM0 2h1v1h-1zM2 2h6v1h-6zM11 2h1v1h-1zM0 3h1v1h-1zM11 3h1v1h-1zM0 4h1v1h-1zM2 4h8v1h-8zM11 4h1v1h-1zM0 5h1v1h-1zM11 5h1v1h-1zM0 6h1v1h-1zM2 6h5v1h-5zM11 6h1v1h-1zM0 7h1v1h-1zM11 7h1v1h-1zM1 8h2v1h-2zM5 8h6v1h-6zM2 9h1v1h-1zM4 9h1v1h-1zM2 10h2v1h-2zM2 11h1v1h-1z"/></symbol>
+      <symbol id="i-scroll" viewBox="0 0 12 12"><path d="M0 0h10v1h-10zM0 1h1v1h-1zM9 1h1v1h-1zM0 2h1v1h-1zM2 2h6v1h-6zM9 2h1v1h-1zM0 3h1v1h-1zM9 3h1v1h-1zM0 4h1v1h-1zM2 4h6v1h-6zM9 4h1v1h-1zM0 5h1v1h-1zM9 5h1v1h-1zM0 6h1v1h-1zM2 6h3v1h-3zM6 6h5v1h-5zM0 7h1v1h-1zM6 7h1v1h-1zM10 7h1v1h-1zM0 8h1v1h-1zM6 8h1v1h-1zM10 8h1v1h-1zM0 9h6v1h-6zM7 9h3v1h-3zM5 10h2v1h-2zM8 10h2v1h-2zM5 11h1v1h-1zM9 11h1v1h-1z"/></symbol>
+      <symbol id="i-down" viewBox="0 0 9 6"><path d="M0 1h9v1h-9zM1 2h7v1h-7zM2 3h5v1h-5zM3 4h3v1h-3zM4 5h1v1h-1z"/></symbol>
+      <symbol id="i-up" viewBox="0 0 9 6"><path d="M4 0h1v1h-1zM3 1h3v1h-3zM2 2h5v1h-5zM1 3h7v1h-7zM0 4h9v1h-9z"/></symbol>
+      <symbol id="i-out" viewBox="0 0 9 9"><path d="M3 0h6v1h-6zM7 1h2v1h-2zM6 2h1v1h-1zM8 2h1v1h-1zM5 3h1v1h-1zM8 3h1v1h-1zM4 4h1v1h-1zM8 4h1v1h-1zM3 5h1v1h-1zM8 5h1v1h-1zM2 6h1v1h-1zM1 7h1v1h-1zM0 8h1v1h-1z"/></symbol>
+    </svg>
     <a class="skip-link" href="#main">Skip to content</a>
 
-    <header class="site-header">
-      <a class="home" href="#top" translate="no">Kingsley Mgbachi<span class="dot">.</span></a>
-      <nav aria-label="Main">
-        <a href="#experience">Experience</a>
-        <a href="#project">Projects</a>
-        <a href="#skills">Skills</a>
-        <a href="#contact">Contact</a>
-        <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Dark theme" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg></button>
-      </nav>
-    </header>
-
-    <main id="main">
-      <section class="hero" id="top">
-        <div class="hero-text">
-          <h1 translate="no">Kingsley<br />Mgbachi<span class="dot">.</span></h1>
-          <p class="role">DevOps Engineer at Swisscom, focused on IT security operations</p>
-          <p class="intro">Originally from Nigeria, now in Switzerland. I came to tech from public health.</p>
+    <main id="main" tabindex="-1">
+      <header class="title" id="top">
+        <div class="portrait">
+          <span><img src="img/kingsley.jpg" width="720" height="900" alt="Portrait of Kingsley Mgbachi smiling, wearing a green knit sweater" fetchpriority="high" /></span>
         </div>
-        <figure class="portrait tilt">
-          <img
-            src="img/kingsley.jpg"
-            width="720"
-            height="900"
-            alt="Portrait of Kingsley Mgbachi smiling, wearing a green knit sweater"
-            fetchpriority="high"
-          />
-          <img class="portrait-color" src="img/kingsley.jpg" width="720" height="900" alt="" aria-hidden="true" />
-        </figure>
-      </section>
+        <h1 id="name" translate="no">Kingsley Mgbachi</h1>
+        <p class="role">DevOps Engineer at Swisscom, focused on IT security operations and compliance</p>
+        <p class="intro">Curious Mind</p>
+      </header>
 
-      <section class="experience" id="experience" aria-labelledby="experience-title">
-        <h2 id="experience-title" class="label">Experience</h2>
-        <div class="timeline">
-          <svg class="route-line" viewBox="0 0 100 1000" preserveAspectRatio="none" aria-hidden="true" focusable="false">
-            <path pathLength="1" d="M50 0 C 95 120, 5 230, 50 330 S 95 560, 50 660 S 5 890, 50 1000" />
-          </svg>
-          <ol class="jobs">
-            <li class="job job-now">
-              <h3>Swisscom</h3>
-              <p class="what">DevOps Engineer · Switzerland</p>
-              <p class="when">Jul 2023 – present</p>
-              <p class="detail">I work in IT security operations, keeping our systems secure and compliant with regulatory requirements.</p>
-            </li>
-            <li class="job">
-              <h3>Powercoders</h3>
-              <p class="what">Web Development Trainee · Bern</p>
-              <p class="when">Apr – Jun 2023</p>
-            </li>
-            <li class="job">
-              <h3>HiCoders</h3>
-              <p class="what">Software Developer trainee · Zurich</p>
-              <p class="when">Jul 2022 – May 2023</p>
-              <p class="detail">Full-stack web programming.</p>
-            </li>
-          </ol>
+      <div class="dlg" hidden>
+        <p class="dlg-box" aria-hidden="true"><span class="dlg-ghost"></span><span class="dlg-text"></span></p>
+        <p class="vh" role="status"></p>
+        <button type="button" class="dlg-next" aria-label="Next message"><svg class="px" viewBox="0 0 9 6" aria-hidden="true"><use href="#i-down" /></svg></button>
+      </div>
+
+      <div class="console">
+        <nav class="menu panel" aria-label="Menu">
+          <ul>
+            <li><a href="#continue" data-screen="continue">Continue</a></li>
+            <li><a href="#chapters" data-screen="chapters">Chapters</a></li>
+            <li><a href="#inventory" data-screen="inventory">Inventory</a></li>
+            <li><a href="#extras" data-screen="extras">Extras</a></li>
+            <li><a href="#options" data-screen="options">Options</a></li>
+            <li><a href="#contact" data-screen="contact">Contact</a></li>
+          </ul>
+          <p class="keys" hidden><kbd>↑</kbd> <kbd>↓</kbd> move <kbd>Enter</kbd> open <kbd>Esc</kbd> back</p>
+          <p class="pad-hint" hidden>Gamepad connected: d-pad moves, A opens, B goes back.</p>
+        </nav>
+
+        <div class="screens">
+          <canvas class="dissolve" aria-hidden="true"></canvas>
+
+          <section class="screen panel" id="continue" aria-labelledby="continue-title">
+            <div class="save">
+              <div class="save-now">
+                <p class="screen-tag">Current save · Chapter 5</p>
+                <h2 id="continue-title">DevOps Engineer</h2>
+                <p class="save-where">Swisscom · Switzerland</p>
+              </div>
+              <dl class="save-time">
+                <div class="playtime" hidden><dt>Time in this chapter</dt><dd data-since="2023-07"></dd></div>
+                <div class="since"><dt>Started</dt><dd>Jul 2023</dd></div>
+              </dl>
+            </div>
+            <p class="detail">I work in IT security operations and compliance at Swisscom, keeping our systems secure and in line with regulatory requirements.</p>
+            <h3 class="sub" id="story-title">Five chapters, from public health to DevOps</h3>
+            <ol class="story" aria-labelledby="story-title">
+              <li><a href="#chapter-1"><b><span class="vh">Chapter </span>1</b><span class="story-l">Bachelor's, public health</span></a></li>
+              <li><a href="#chapter-2"><b><span class="vh">Chapter </span>2</b><span class="story-l">Master's, public health</span></a></li>
+              <li><a href="#chapter-3"><b><span class="vh">Chapter </span>3</b><span class="story-l">Software developer trainee</span></a></li>
+              <li><a href="#chapter-4"><b><span class="vh">Chapter </span>4</b><span class="story-l">Web development trainee</span></a></li>
+              <li class="now"><a href="#chapter-5"><b><span class="vh">Chapter </span>5</b><span class="story-l">DevOps Engineer</span></a></li>
+            </ol>
+            <p class="actions">
+              <span class="email" data-email-box hidden><a class="btn primary" href="#contact" data-email="open">Email me</a></span>
+              <a class="btn" href="https://www.linkedin.com/in/kingsleymgb/" target="_blank" rel="noopener">LinkedIn</a>
+              <a class="btn" href="https://github.com/kingsleyukr" target="_blank" rel="noopener">GitHub</a>
+            </p>
+          </section>
+
+          <section class="screen panel" id="chapters" aria-labelledby="chapters-title">
+            <p class="screen-tag">Load chapter</p>
+            <h2 id="chapters-title">Experience &amp; education</h2>
+            <ol class="slots" reversed>
+              <li class="slot current" id="chapter-5" data-start="2023-07" data-end="">
+                <p class="slot-n">Chapter 5 <span>Current</span></p>
+                <h3>DevOps Engineer</h3>
+                <p class="what">Swisscom · Switzerland</p>
+                <p class="when">Jul 2023 – present</p>
+                <p class="len" hidden><span class="len-bar" aria-hidden="true"></span><span class="len-txt"></span></p>
+              </li>
+              <li class="slot" id="chapter-4" data-start="2023-04" data-end="2023-06">
+                <p class="slot-n">Chapter 4</p>
+                <h3>Web Development Trainee</h3>
+                <p class="what">Powercoders · Bern</p>
+                <p class="when">Apr – Jun 2023</p>
+                <p class="len" hidden><span class="len-bar" aria-hidden="true"></span><span class="len-txt"></span></p>
+              </li>
+              <li class="slot" id="chapter-3" data-start="2022-07" data-end="2023-05">
+                <p class="slot-n">Chapter 3</p>
+                <h3>Software Developer Trainee</h3>
+                <p class="what">HiCoders · Zurich</p>
+                <p class="when">Jul 2022 – May 2023</p>
+                <p class="slot-more">Full-stack web programming.</p>
+                <p class="len" hidden><span class="len-bar" aria-hidden="true"></span><span class="len-txt"></span></p>
+              </li>
+              <li class="slot" id="chapter-2" data-start="2016" data-end="2018">
+                <p class="slot-n">Chapter 2</p>
+                <h3>Master's in Public Health Education and Promotion</h3>
+                <p class="what">University of Benin · Nigeria</p>
+                <p class="when">2016 – 2018</p>
+                <p class="len" hidden><span class="len-bar" aria-hidden="true"></span><span class="len-txt"></span></p>
+              </li>
+              <li class="slot" id="chapter-1" data-start="2008" data-end="2013">
+                <p class="slot-n">Chapter 1</p>
+                <h3>Bachelor's in Public Health Education and Promotion</h3>
+                <p class="what">Delta State University · Nigeria</p>
+                <p class="when">2008 – 2013</p>
+                <p class="len" hidden><span class="len-bar" aria-hidden="true"></span><span class="len-txt"></span></p>
+              </li>
+            </ol>
+          </section>
+
+          <section class="screen panel" id="inventory" aria-labelledby="inventory-title">
+            <p class="screen-tag">Inventory</p>
+            <h2 id="inventory-title">Skills</h2>
+            <dl class="bag">
+              <div><dt><svg class="px" viewBox="0 0 12 12" aria-hidden="true"><use href="#i-shield" /></svg>Security</dt><dd><span>Security operations</span><span>Compliance</span><span>Splunk</span></dd></div>
+              <div><dt><svg class="px" viewBox="0 0 12 12" aria-hidden="true"><use href="#i-gauge" /></svg>Monitoring &amp; logging</dt><dd><span>Prometheus</span><span>Grafana</span><span>ELK</span></dd></div>
+              <div><dt><svg class="px" viewBox="0 0 12 12" aria-hidden="true"><use href="#i-crate" /></svg>Containers</dt><dd><span>Docker</span><span>Kubernetes</span></dd></div>
+              <div><dt><svg class="px" viewBox="0 0 12 12" aria-hidden="true"><use href="#i-cloud" /></svg>Cloud</dt><dd><span>AWS</span></dd></div>
+              <div><dt><svg class="px" viewBox="0 0 12 12" aria-hidden="true"><use href="#i-prompt" /></svg>OS &amp; scripting</dt><dd><span>Linux</span><span>Python</span></dd></div>
+              <div><dt><svg class="px" viewBox="0 0 12 12" aria-hidden="true"><use href="#i-speech" /></svg>Languages</dt><dd><span>English (native)</span><span>German (professional, B2)</span></dd></div>
+              <div class="wide"><dt><svg class="px" viewBox="0 0 12 12" aria-hidden="true"><use href="#i-scroll" /></svg>Certificates</dt><dd><span>Google IT Support Professional Certificate</span><span>Introduction to Kubernetes</span><span>Introduction to Cloud Computing</span></dd></div>
+            </dl>
+          </section>
+
+          <section class="screen panel" id="extras" aria-labelledby="extras-title">
+            <p class="screen-tag">Extras</p>
+            <h2 id="extras-title">Hobby projects</h2>
+            <div class="extras">
+              <article class="extra">
+                <img src="img/wearcast.jpg" width="390" height="620" loading="lazy" alt="WearCast start screen: Dress for the whole day, not just this minute" />
+                <div>
+                  <h3 translate="no">WearCast</h3>
+                  <p>A weather app that tells you what to wear for the whole day, not just right now. It can send a morning outfit, an evening preview and severe-weather warnings, and it works offline.</p>
+                  <a class="go" href="https://wearcast.pages.dev" target="_blank" rel="noopener">Open WearCast<svg class="px" viewBox="0 0 9 9" aria-hidden="true"><use href="#i-out" /></svg></a>
+                </div>
+              </article>
+              <article class="extra">
+                <img src="img/church.jpg" width="390" height="620" loading="lazy" alt="Church website home page on a phone" />
+                <div>
+                  <h3>Church website</h3>
+                  <p>A website for a church community in English, German and French, with events, a weekly schedule and a contact form. Self-hosted with Docker.</p>
+                  <a class="go" href="https://lwibern.ch" target="_blank" rel="noopener">Open lwibern.ch<svg class="px" viewBox="0 0 9 9" aria-hidden="true"><use href="#i-out" /></svg></a>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <section class="screen panel" id="options" aria-labelledby="options-title">
+            <p class="screen-tag">Options</p>
+            <h2 id="options-title">Settings</h2>
+            <div class="opts">
+              <p class="opt" data-js-only hidden><span>Theme</span><button type="button" class="switch" data-theme-toggle aria-pressed="false" hidden>Dark mode <span class="onoff" aria-hidden="true"></span></button></p>
+              <p class="opt" data-js-only hidden><span>Motion</span><span><button type="button" class="switch" data-motion-toggle aria-pressed="false">Animation <span class="onoff" aria-hidden="true"></span></button><span class="opt-note" data-motion-note hidden>Off, because your system asks for reduced motion.</span></span></p>
+              <p class="opt" data-js-only hidden><span>Controls</span><span class="controls"><span><kbd>Enter</kbd> goes to the menu, then opens a screen</span><span><kbd>↑</kbd> <kbd>↓</kbd> move in the menu</span><span><kbd>Esc</kbd> goes back to the menu</span><span>A gamepad works too</span></span></p>
+              <noscript><p class="opt"><span>Theme</span><span>Follows your system setting</span></p></noscript>
+            </div>
+          </section>
+
+          <section class="screen panel" id="contact" aria-labelledby="contact-title">
+            <p class="screen-tag">Contact</p>
+            <h2 id="contact-title">Say hello</h2>
+            <ul class="links">
+              <li class="email" data-email-box hidden><a href="#contact" data-email="open"><b>Email me</b><span>Opens your email app</span></a></li>
+              <li><a href="https://www.linkedin.com/in/kingsleymgb/" target="_blank" rel="noopener"><b>LinkedIn</b><span>linkedin.com/in/kingsleymgb</span></a></li>
+              <li><a href="https://github.com/kingsleyukr" target="_blank" rel="noopener"><b>GitHub</b><span>github.com/kingsleyukr</span></a></li>
+            </ul>
+            <p class="aside">Outside work: good food, gaming, cycling and football.</p>
+          </section>
+
+          <p class="to-menu" hidden><button type="button" class="btn"><svg class="px" viewBox="0 0 9 6" aria-hidden="true"><use href="#i-up" /></svg>Back to menu</button></p>
         </div>
-
-        <h2 class="label education-title">Education</h2>
-        <ul class="education">
-          <li>
-            <span class="when">2016 – 2018</span>
-            <span>Master's in Public Health Education and Promotion, University of Benin</span>
-          </li>
-          <li>
-            <span class="when">2008 – 2013</span>
-            <span>Bachelor's in Public Health Education and Promotion, Delta State University</span>
-          </li>
-        </ul>
-      </section>
-
-      <section class="work" id="project" aria-labelledby="project-title">
-        <h2 id="project-title" class="label">Hobby projects</h2>
-        <article class="project">
-          <div class="project-text">
-            <h3 translate="no">WearCast</h3>
-            <p>
-              A weather app that tells you what to wear for the whole day, not
-              just right now. It can send a morning outfit, an evening preview
-              and severe-weather warnings, and it works offline.
-            </p>
-            <p class="links">
-              <a href="https://wearcast.pages.dev" target="_blank" rel="noopener">Open WearCast<span aria-hidden="true"> ↗</span></a>
-            </p>
-          </div>
-          <img class="project-shot tilt" src="img/wearcast.jpg" width="390" height="620" loading="lazy" alt="WearCast start screen: Dress for the whole day, not just this minute" />
-        </article>
-        <article class="project">
-          <div class="project-text">
-            <h3>Church website</h3>
-            <p>A website for a church community in English, German and French, with events, a weekly schedule and a contact form. Self-hosted with Docker.</p>
-            <p class="links">
-              <a href="https://lwibern.ch" target="_blank" rel="noopener">lwibern.ch<span aria-hidden="true"> ↗</span></a>
-            </p>
-          </div>
-          <img class="project-shot tilt" src="img/church.jpg" width="390" height="620" loading="lazy" alt="Church website home page on a phone" />
-        </article>
-      </section>
-
-      <section class="skills" id="skills" aria-labelledby="skills-title">
-        <h2 id="skills-title" class="label">Skills</h2>
-        <dl>
-          <div><dt>Security</dt><dd>Security operations, compliance, Splunk</dd></div>
-          <div><dt>Containers</dt><dd>Docker, Kubernetes</dd></div>
-          <div><dt>Cloud</dt><dd>AWS</dd></div>
-          <div><dt>Monitoring &amp; logging</dt><dd>Prometheus, Grafana, ELK</dd></div>
-          <div><dt>OS &amp; scripting</dt><dd>Linux, Python</dd></div>
-          <div><dt>Languages</dt><dd>English (native), German (professional, B2)</dd></div>
-          <div><dt>Certificates</dt><dd>Google IT Support Professional Certificate, Introduction to Kubernetes, Introduction to Cloud Computing</dd></div>
-        </dl>
-      </section>
-
-      <section class="contact" id="contact" aria-labelledby="contact-title">
-        <h2 id="contact-title" class="label">Contact</h2>
-        <p class="contact-line">
-          <a href="https://www.linkedin.com/in/kingsleymgb/" target="_blank" rel="noopener">LinkedIn</a>
-          <a href="https://github.com/kingsleyukr" target="_blank" rel="noopener">GitHub</a>
-          <span class="email" data-email-box hidden><a href="#contact" data-email="open">Email me</a></span>
-        </p>
-        <p class="aside">Outside work: good food, gaming, cycling and football.</p>
-      </section>
+      </div>
     </main>
-
-    <footer class="site-footer">© 2026 Kingsley Mgbachi</footer>
+    <footer class="foot">© 2026 Kingsley Mgbachi</footer>
   </body>
 </html>
